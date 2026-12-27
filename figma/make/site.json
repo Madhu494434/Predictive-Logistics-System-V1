@@ -1,0 +1,10 @@
+{
+  "description": "Streamline last-mile delivery with real-time order tracking, predictive analytics, and route optimization, enhancing efficiency for logistics providers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
